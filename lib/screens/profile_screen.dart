@@ -846,6 +846,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
     );
   }
 
+
   // Maktab AI versiyasi va ma'lumotlari
   Widget _buildFooterVersion() {
     return Column(
