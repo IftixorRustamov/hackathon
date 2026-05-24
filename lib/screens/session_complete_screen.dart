@@ -207,5 +207,6 @@ class SessionCompleteScreen extends StatelessWidget {
         ],
       ),
     );
+
   }
 }
