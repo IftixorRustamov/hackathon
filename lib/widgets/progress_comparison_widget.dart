@@ -21,7 +21,7 @@ class ProgressComparisonWidget extends StatelessWidget {
               Text('📈', style: TextStyle(fontSize: 12)),
               SizedBox(width: 6),
               Text(
-                'YOUR PROGRESS',
+                'SIZNING RIVOJINGIZ',
                 style: TextStyle(
                   color: Color(0xFF639922),
                   fontSize: 10,
@@ -36,7 +36,7 @@ class ProgressComparisonWidget extends StatelessWidget {
             mainAxisAlignment: MainAxisAlignment.spaceBetween,
             children: const [
               Text(
-                'Previous best: 70% (⭐⭐)',
+                'Avvalgi natija: 70% (⭐⭐)',
                 style: TextStyle(
                   color: Colors.black87,
                   fontSize: 11,
@@ -44,7 +44,7 @@ class ProgressComparisonWidget extends StatelessWidget {
                 ),
               ),
               Text(
-                'This attempt: 90% (⭐⭐⭐)',
+                'Ushbu urinish: 90% (⭐⭐⭐)',
                 style: TextStyle(
                   color: Colors.black87,
                   fontSize: 11,
@@ -68,7 +68,7 @@ class ProgressComparisonWidget extends StatelessWidget {
               ),
               Expanded(
                 child: Text(
-                  '+20% improvement — Great work! 💪',
+                  '+20% yaxshilanish — Baranalla! 💪',
                   style: TextStyle(
                     color: Color(0xFF639922),
                     fontSize: 12,

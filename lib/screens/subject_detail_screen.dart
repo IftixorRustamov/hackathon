@@ -292,11 +292,11 @@ class _SubjectDetailScreenState extends State<SubjectDetailScreen> {
                   scrollDirection: Axis.horizontal,
                   child: Row(
                     children: [
-                      _buildPillTab('all', 'Barchasi (All)'),
+                      _buildPillTab('all', 'Barchasi'),
                       const SizedBox(width: 8),
-                      _buildPillTab('unstarted', 'Boshlanmagan (Not started)'),
+                      _buildPillTab('unstarted', 'Boshlanmagan'),
                       const SizedBox(width: 8),
-                      _buildPillTab('completed', 'Tugallangan (Completed)'),
+                      _buildPillTab('completed', 'Tugallangan'),
                     ],
                   ),
                 ),
@@ -306,7 +306,7 @@ class _SubjectDetailScreenState extends State<SubjectDetailScreen> {
               const Padding(
                 padding: EdgeInsets.symmetric(horizontal: 24.0, vertical: 8.0),
                 child: Text(
-                  'SHU HAFTA (THIS WEEK)',
+                  'SHU HAFTALIK DARSLAR',
                   style: TextStyle(
                     color: Color(0xFF787583),
                     fontSize: 12,
@@ -382,10 +382,10 @@ class _SubjectDetailScreenState extends State<SubjectDetailScreen> {
                                       const SizedBox(height: 6),
                                       Text(
                                         isNotStarted
-                                            ? 'Boshlanmagan (Not started)'
+                                            ? 'Boshlanmagan'
                                             : lesson['status'] == 'completed'
-                                            ? 'Yakunlandi (Completed)'
-                                            : 'Jarayonda (In progress)',
+                                            ? 'Tugallangan'
+                                            : 'Jarayonda',
                                         style: TextStyle(
                                           color: isNotStarted
                                               ? const Color(0xFF474552)
@@ -525,7 +525,7 @@ class _SubjectDetailScreenState extends State<SubjectDetailScreen> {
     // Interactive Scaffold messenger to show feedback
     ScaffoldMessenger.of(context).showSnackBar(
       SnackBar(
-        content: Text('"${lesson['title']}" lesson interaction! Overall Subject progress now at ${(newProgress * 100).toInt()}% done.'),
+        content: Text('"${lesson['title']}" darsi faollashdi! Fanning umumiy oʻzlashtirilishi ${(newProgress * 100).toInt()}% ga yetdi.'),
         duration: const Duration(seconds: 2),
         backgroundColor: const Color(0xFF7067CC),
         behavior: SnackBarBehavior.floating,
@@ -538,17 +538,17 @@ class _SubjectDetailScreenState extends State<SubjectDetailScreen> {
     if (id == 'math') {
       return [
         {
-          'title': 'Advanced Multiplication',
+          'title': 'Kengaytirilgan koʻpaytirish',
           'status': 'not_started',
           'today_badge': true,
         },
         {
-          'title': 'Introduction to Fractions',
+          'title': 'Kasrlar bilan tanishish',
           'status': 'in_progress',
           'today_badge': false,
         },
         {
-          'title': 'Basic Addition & Subtraction',
+          'title': 'Asosiy qoʻshish va ayirish',
           'status': 'completed',
           'today_badge': false,
         }
@@ -556,17 +556,17 @@ class _SubjectDetailScreenState extends State<SubjectDetailScreen> {
     } else if (id == 'science') {
       return [
         {
-          'title': 'Photosynthesis and Plants',
+          'title': 'Fotosintez va oʻsimliklar nuri',
           'status': 'in_progress',
           'today_badge': true,
         },
         {
-          'title': 'Solar System & Gravity',
+          'title': 'Quyosh tizimi va tortishish kuchi',
           'status': 'not_started',
           'today_badge': false,
         },
         {
-          'title': 'Water Cycle & Weather',
+          'title': 'Suv aylanishi va ob-havo oqimi',
           'status': 'completed',
           'today_badge': false,
         }
@@ -587,12 +587,12 @@ class _SubjectDetailScreenState extends State<SubjectDetailScreen> {
     } else {
       return [
         {
-          'title': 'English Vocabulary Basics',
+          'title': 'Ingliz tili asosiy soʻzlari',
           'status': 'in_progress',
           'today_badge': true,
         },
         {
-          'title': 'Present Continuous Tense',
+          'title': 'Hozirgi davomiy zamon (Continuous)',
           'status': 'not_started',
           'today_badge': false,
         }

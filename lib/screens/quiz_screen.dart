@@ -33,65 +33,64 @@ class _QuizScreenState extends State<QuizScreen> {
   // Custom quiz questions bank
   final List<Map<String, dynamic>> _questions = [
     {
-      'question': 'What is ½ written as a decimal number?',
+      'question': '½ kasri oʻnli kasr koʻrinishida qanday yoziladi?',
       'options': ['0.12', '0.50', '0.25', '1.2'],
       'correctIndex': 1,
-      'hint': 'Divide the top number by the bottom: 1 ÷ 2 = 0.50',
+      'hint': 'Suratni maxrajga boʻling: 1 ÷ 2 = 0.50',
     },
     {
-      'question': 'Solve the following expression: (2 + 3) × 4 - 5',
+      'question': 'Quyidagi ifodani hisoblang: (2 + 3) × 4 - 5',
       'options': ['15', '20', '11', '25'],
       'correctIndex': 0,
-      'hint': 'Apply BODMAS/PEMDAS rule. First calculate brackets: 2 + 3 = 5, then multiply.',
+      'hint': 'Amallar tartibiga rioya qiling. Avval qavs ichi: 2 + 3 = 5, keyin koʻpaytirish.',
     },
     {
-      'question': 'What is the sum of angles in a flat triangle?',
+      'question': 'Yassi uchburchakning burchaklari yigʻindisi nechaga teng?',
       'options': ['90°', '360°', '180°', '270°'],
       'correctIndex': 2,
-      'hint': 'A triangle\'s internal angles always add up to a straight line degree value.',
+      'hint': 'Uchburchakning ichki burchaklari yigʻindisi har doim toʻgʻri chiziq burchagiga (180°) teng.',
     },
     {
-      'question': 'Which fraction is equivalent to 4/16?',
+      'question': 'Qaysi kasr 4/16 ga teng kuchli (ekvivalent)?',
       'options': ['1/2', '1/4', '1/8', '2/3'],
       'correctIndex': 1,
-      'hint': 'Divide both numerator and denominator by their greatest common divisor (4).',
+      'hint': 'Surat va maxrajni ularning eng katta umumiy boʻluvchisiga (4) boʻling.',
     },
     {
-      // Index 4 matches the visual screenshot exactly: "What is ¾ written as a decimal number?"
-      'question': 'What is ¾ written as a decimal number?',
+      'question': '¾ kasri oʻnli kasr koʻrinishida qanday yoziladi?',
       'options': ['0.34', '0.75', '0.50', '3.4'],
-      'correctIndex': 1, // B is correct
-      'hint': 'Divide the top number by the bottom: 3 ÷ 4 = 0.75',
+      'correctIndex': 1,
+      'hint': 'Suratni maxrajga boʻling: 3 ÷ 4 = 0.75',
     },
     {
-      'question': 'What is the square root of 144?',
+      'question': '144 ning kvadrat ildizi nechaga teng?',
       'options': ['10', '12', '14', '16'],
       'correctIndex': 1,
-      'hint': 'Find the positive number which when multiplied by itself equals 144.',
+      'hint': 'Kvadrat shaklida koʻpaytirilganda 144 ga teng boʻladigan musbat sonni toping.',
     },
     {
-      'question': 'Solve for x: 3x + 7 = 22',
+      'question': 'Tenglamani yeching: 3x + 7 = 22',
       'options': ['3', '4', '5', '6'],
       'correctIndex': 2,
-      'hint': 'Subtract 7 from both sides to get 3x = 15, then divide by 3.',
+      'hint': 'Tenglikning har ikki qismidan 7 ni ayiring (3x = 15), keyin 3 ga boʻling.',
     },
     {
-      'question': 'What is 20% of 150?',
+      'question': '150 ning 20% i nechaga teng?',
       'options': ['20', '30', '40', '50'],
       'correctIndex': 1,
-      'hint': 'Multiply 150 by 0.20 or find one-fifth of 150.',
+      'hint': '150 ni 0.20 ga koʻpaytiring yoki 150 ning beshdan bir qismini toping.',
     },
     {
-      'question': 'Which of these is a prime number?',
+      'question': 'Ulardan qaysi biri tub son hisoblanadi?',
       'options': ['9', '15', '17', '21'],
       'correctIndex': 2,
-      'hint': 'A prime number is only divisible by 1 and itself.',
+      'hint': 'Tub son faqat 1 ga va oʻziga boʻlinadi.',
     },
     {
-      'question': 'What is 5 cubed (5³)?',
+      'question': '5 ning kubi (5³) nechaga teng?',
       'options': ['25', '75', '125', '150'],
       'correctIndex': 2,
-      'hint': 'Multiply 5 by itself three times: 5 × 5 × 5.',
+      'hint': '5 ni oʻz-oʻziga uch marta koʻpaytiring: 5 × 5 × 5.',
     }
   ];
 
@@ -251,7 +250,7 @@ class _QuizScreenState extends State<QuizScreen> {
               child: Column(
                 children: [
                   Text(
-                    'Question ${_currentQuestionIndex + 1} of $_totalQuestions',
+                    '${_currentQuestionIndex + 1}-savol, jami $_totalQuestions',
                     style: const TextStyle(
                       color: Color(0xFF949494),
                       fontSize: 12,
@@ -350,7 +349,7 @@ class _QuizScreenState extends State<QuizScreen> {
                       ),
                       SizedBox(width: 8),
                       Text(
-                        'Next question in 2...',
+                        'Keyingi savol 2 soniyada...',
                         style: TextStyle(
                           color: Color(0xFF949494),
                           fontSize: 12,
@@ -375,7 +374,7 @@ class _QuizScreenState extends State<QuizScreen> {
                       mainAxisSize: MainAxisSize.min,
                       children: const [
                         Text(
-                          'Next question',
+                          'Keyingi savol',
                           style: TextStyle(
                             color: Colors.white,
                             fontSize: 12,

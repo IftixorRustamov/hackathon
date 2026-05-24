@@ -19,7 +19,7 @@ class StarsRatingWidget extends StatelessWidget {
         ),
         const SizedBox(height: 6),
         const Text(
-          'PERFECT 3-STAR RATING!',
+          'MUKAMMAL 3-YULDUZLI NATIJA!',
           style: TextStyle(
             color: Color(0xFF963B00),
             fontSize: 11,

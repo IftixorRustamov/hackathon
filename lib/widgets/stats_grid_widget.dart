@@ -17,9 +17,9 @@ class StatsGridWidget extends StatelessWidget {
         children: [
           Row(
             children: [
-              Expanded(child: _buildStatItem('ACCURACY', '90%', const Color(0xFF639922))),
+              Expanded(child: _buildStatItem('ANIQLIK', '90%', const Color(0xFF639922))),
               Container(width: 1, height: 48, color: const Color(0xFFE8E8E8)),
-              Expanded(child: _buildStatItem('CORRECT', '9 / 10', Colors.black87)),
+              Expanded(child: _buildStatItem('TOʻGʻRI', '9 / 10', Colors.black87)),
             ],
           ),
           const Padding(
@@ -28,9 +28,9 @@ class StatsGridWidget extends StatelessWidget {
           ),
           Row(
             children: [
-              Expanded(child: _buildStatItem('BEST STREAK', '🔥 7', const Color(0xFFE17100))),
+              Expanded(child: _buildStatItem('ENG YAXSHI SERIYA', '🔥 7', const Color(0xFFE17100))),
               Container(width: 1, height: 48, color: const Color(0xFFE8E8E8)),
-              Expanded(child: _buildStatItem('SPEED BONUS', '+15 XP', const Color(0xFF7F77DD))),
+              Expanded(child: _buildStatItem('TEZLIK BONUSI', '+15 XP', const Color(0xFF7F77DD))),
             ],
           ),
           const Padding(
@@ -39,9 +39,9 @@ class StatsGridWidget extends StatelessWidget {
           ),
           Row(
             children: [
-              Expanded(child: _buildStatItem('PERFECT HEARTS', '❤️ +10 XP', const Color(0xFFFA2B36))),
+              Expanded(child: _buildStatItem('MUKAMMAL JONLAR', '❤️ +10 XP', const Color(0xFFFA2B36))),
               Container(width: 1, height: 48, color: const Color(0xFFE8E8E8)),
-              Expanded(child: _buildStatItem('TIME TAKEN', '4:32', const Color(0xFF949494))),
+              Expanded(child: _buildStatItem('KETGAN VAQT', '4:32', const Color(0xFF949494))),
             ],
           ),
         ],

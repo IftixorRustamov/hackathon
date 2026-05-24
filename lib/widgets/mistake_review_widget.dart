@@ -37,7 +37,7 @@ class _MistakeReviewWidgetState extends State<MistakeReviewWidget> {
                   const Text('💡', style: TextStyle(fontSize: 14)),
                   const SizedBox(width: 6),
                   const Text(
-                    '1 mistake to review',
+                    'Koʻrib chiqish uchun 1 ta xato',
                     style: TextStyle(
                       color: Color(0xFF3C3489),
                       fontSize: 12,
@@ -63,7 +63,7 @@ class _MistakeReviewWidgetState extends State<MistakeReviewWidget> {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   const Text(
-                    'Q3: What is 2.5 + 1.75?',
+                    '3-savol: 2.5 + 1.75 nechaga teng?',
                     style: TextStyle(
                       color: Colors.black,
                       fontSize: 13,
@@ -74,7 +74,7 @@ class _MistakeReviewWidgetState extends State<MistakeReviewWidget> {
                   Row(
                     children: const [
                       Text(
-                        '✗ Your answer: ',
+                        '✗ Sizning javobingiz: ',
                         style: TextStyle(
                           color: Color(0xFFFA2B36),
                           fontSize: 12,
@@ -95,7 +95,7 @@ class _MistakeReviewWidgetState extends State<MistakeReviewWidget> {
                   Row(
                     children: const [
                       Text(
-                        '✓ Correct answer: ',
+                        '✓ Toʻgʻri javob: ',
                         style: TextStyle(
                           color: Color(0xFF639922),
                           fontSize: 12,
@@ -118,7 +118,7 @@ class _MistakeReviewWidgetState extends State<MistakeReviewWidget> {
                       _showMistakeExplanation(context);
                     },
                     child: const Text(
-                      'Explain my mistake',
+                      'Xatoimni tushuntirib bering',
                       style: TextStyle(
                         color: Color(0xFF7F77DD),
                         fontSize: 12,

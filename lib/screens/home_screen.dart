@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:hackathon/screens/subject_detail_screen.dart';
 import '../models/subject.dart';
 import '../widgets/subject_card.dart';
+import 'subject_detail_screen.dart';
 
 class HomeScreen extends StatefulWidget {
   final int level;
@@ -113,7 +113,7 @@ class _HomeScreenState extends State<HomeScreen> {
                       });
                     },
                     decoration: const InputDecoration(
-                      hintText: 'Search lessons, subjects...',
+                      hintText: 'Darslar yoki fanlarni qidirish...',
                       border: InputBorder.none,
                       hintStyle: TextStyle(
                         color: Color(0x99474552),
@@ -141,7 +141,7 @@ class _HomeScreenState extends State<HomeScreen> {
             mainAxisAlignment: MainAxisAlignment.spaceBetween,
             children: [
               const Text(
-                'Your Subjects',
+                'Sizning fanlaringiz',
                 style: TextStyle(
                   color: Color(0xFF1C1B21),
                   fontSize: 18,
@@ -150,7 +150,7 @@ class _HomeScreenState extends State<HomeScreen> {
                 ),
               ),
               Text(
-                '${filtered.length} items',
+                '${filtered.length} ta fan',
                 style: const TextStyle(
                   color: Colors.grey,
                   fontSize: 11,
@@ -161,7 +161,7 @@ class _HomeScreenState extends State<HomeScreen> {
           ),
           const SizedBox(height: 12),
 
-          // Bento Dynamic grid view of card metrics
+          // High fidelity vertical listing of full cards matching your style
           Expanded(
             child: filtered.isEmpty
                 ? Center(
@@ -171,7 +171,7 @@ class _HomeScreenState extends State<HomeScreen> {
                   Icon(Icons.info_outline, size: 40, color: Colors.grey.shade300),
                   const SizedBox(height: 8),
                   const Text(
-                    'No subjects match search term',
+                    'Qidiruvga mos keladigan fan topilmadi',
                     style: TextStyle(color: Colors.grey, fontSize: 13),
                   ),
                 ],
@@ -208,5 +208,4 @@ class _HomeScreenState extends State<HomeScreen> {
       ),
     );
   }
-
 }

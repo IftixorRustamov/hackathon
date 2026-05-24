@@ -39,7 +39,7 @@ class SessionActionButtons extends StatelessWidget {
                 Icon(Icons.refresh_rounded, color: Colors.white, size: 18),
                 SizedBox(width: 8),
                 Text(
-                  'Retry to improve',
+                  'Yaxshilash uchun qayta urinish',
                   style: TextStyle(
                     color: Colors.white,
                     fontSize: 14,
@@ -69,7 +69,7 @@ class SessionActionButtons extends StatelessWidget {
                 Icon(Icons.arrow_back, color: Color(0xFF949494), size: 16),
                 SizedBox(width: 8),
                 Text(
-                  'Back to lessons',
+                  'Darslarga qaytish',
                   style: TextStyle(
                     color: Color(0xFF949494),
                     fontSize: 14,

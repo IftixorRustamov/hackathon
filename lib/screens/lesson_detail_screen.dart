@@ -32,32 +32,32 @@ class _LessonDetailScreenState extends State<LessonDetailScreen> {
 
   final List<Map<String, dynamic>> _quizQuestions = [
     {
-      'question': 'Which organelle is responsible for hosting photosynthesis in plant cells?',
+      'question': 'Oʻsimlik hujayralarida fotosintez jarayoni qaysi organoidda amalga oshadi?',
       'options': [
-        'Mitochondria',
-        'Chloroplast',
-        'Ribosome',
-        'Cell Wall'
+        'Mitoxondriya',
+        'Xloroplast',
+        'Ribosoma',
+        'Hujayra qobigʻi'
       ],
       'correctIndex': 1,
     },
     {
-      'question': 'What chemical compound absorbs solar energy inside chloroplasts?',
+      'question': 'Xloroplastlar ichida quyosh energiyasini qaysi kimyoviy birikma yutadi?',
       'options': [
-        'Chlorophyll',
-        'Carotenoid',
-        'Anthocyanin',
-        'Hemoglobin'
+        'Xlorofill',
+        'Karotinoid',
+        'Antosian',
+        'Gemoglobin'
       ],
       'correctIndex': 0,
     },
     {
-      'question': 'What are the primary byproducts released as a result of photosynthesis?',
+      'question': 'Fotosintez natijasida qanday asosiy mahsulotlar hosil boʻladi?',
       'options': [
-        'Carbon Dioxide and Sugars',
-        'Water and Carbon',
-        'Glucose and Oxygen',
-        'Nitrogen and Heat'
+        'Karbonat angidrid va shakar',
+        'Suv va uglerod',
+        'Glyukoza va kislorod',
+        'Azot va issiqlik'
       ],
       'correctIndex': 2,
     }
@@ -114,7 +114,7 @@ class _LessonDetailScreenState extends State<LessonDetailScreen> {
                             ),
                             const SizedBox(width: 6),
                             Text(
-                              '${widget.subject.title.toUpperCase()} • PLANT SYSTEMS',
+                              '${widget.subject.title.toUpperCase()} • OʻSIMLIK TIZIMLARI',
                               style: const TextStyle(
                                 color: Color(0xFF0369A1),
                                 fontSize: 12,
@@ -146,7 +146,7 @@ class _LessonDetailScreenState extends State<LessonDetailScreen> {
                             const Icon(Icons.timer_outlined, size: 14, color: Color(0xFF949494)),
                             const SizedBox(width: 4),
                             const Text(
-                              '12 min read',
+                              '12 daqiqalik oʻqish',
                               style: TextStyle(
                                 color: Color(0xFF949494),
                                 fontSize: 12,
@@ -157,7 +157,7 @@ class _LessonDetailScreenState extends State<LessonDetailScreen> {
                             const Icon(Icons.align_vertical_bottom_rounded, size: 14, color: Color(0xFF949494)),
                             const SizedBox(width: 4),
                             const Text(
-                              '8 min audio',
+                              '8 daqiqalik audio dars',
                               style: TextStyle(
                                 color: Color(0xFF949494),
                                 fontSize: 12,
@@ -172,7 +172,7 @@ class _LessonDetailScreenState extends State<LessonDetailScreen> {
                                 borderRadius: BorderRadius.circular(10),
                               ),
                               child: const Text(
-                                'Lvl 4',
+                                '4-bosqich',
                                 style: TextStyle(
                                   color: Color(0xFF0369A1),
                                   fontSize: 10,
@@ -188,9 +188,9 @@ class _LessonDetailScreenState extends State<LessonDetailScreen> {
                         // Chapter 1: Role of Sunlight
                         _buildChapterCard(
                           chapterNumber: 1,
-                          title: 'The Role of Sunlight',
-                          bodyText: 'Plants use sunlight as their primary energy source. Through photosynthesis, solar energy is converted into chemical energy.',
-                          highlightedWord: 'sunlight',
+                          title: 'Quyosh nurining roli',
+                          bodyText: 'Oʻsimliklar quyosh nuridan asosiy energiya manbai sifatida foydalanadi. Fotosintez orqali quyosh energiyasi kimyoviy energiyaga aylanadi.',
+                          highlightedWord: 'quyosh',
                           iconColor: const Color(0xFF639922),
                         ),
                         const SizedBox(height: 24),
@@ -198,10 +198,10 @@ class _LessonDetailScreenState extends State<LessonDetailScreen> {
                         // Chapter 2: Chlorophyll & Leaves
                         _buildChapterCard(
                           chapterNumber: 2,
-                          title: 'Chlorophyll & Leaves',
-                          bodyText: 'Inside plant cells are special structures called chloroplasts. These contain chlorophyll, the pigment that absorbs sunlight and gives plants their vibrant green color.',
-                          highlightedWord: 'chloroplasts',
-                          highlightedWord2: 'chlorophyll',
+                          title: 'Xlorofill va barglar',
+                          bodyText: 'Oʻsimlik hujayralari ichida xloroplastlar deb ataladigan maxsus tuzilmalar mavjud. Ularda quyosh nurini yutadigan va oʻsimliklarga yorqin yashil rang beradigan xlorofill pigmenti mavjud.',
+                          highlightedWord: 'xloroplastlar',
+                          highlightedWord2: 'xlorofill',
                           iconColor: const Color(0xFF0EA5E9),
                           customChild: Column(
                             crossAxisAlignment: CrossAxisAlignment.start,
@@ -229,7 +229,7 @@ class _LessonDetailScreenState extends State<LessonDetailScreen> {
                                     padding: const EdgeInsets.symmetric(vertical: 8),
                                     alignment: Alignment.center,
                                     child: const Text(
-                                      'Chloroplast structure and light absorption',
+                                      'Xloroplast tuzilishi va yorugʻlikning yutilishi',
                                       style: TextStyle(
                                         color: Color(0xFF949494),
                                         fontSize: 12,
@@ -263,7 +263,7 @@ class _LessonDetailScreenState extends State<LessonDetailScreen> {
                                         Text('💡', style: TextStyle(fontSize: 14)),
                                         SizedBox(width: 8),
                                         Text(
-                                          'Quick check',
+                                          'Tezkor savol-javob',
                                           style: TextStyle(
                                             color: Color(0xFF0369A1),
                                             fontSize: 12,
@@ -274,7 +274,7 @@ class _LessonDetailScreenState extends State<LessonDetailScreen> {
                                     ),
                                     const SizedBox(height: 8),
                                     const Text(
-                                      'What pigment captures solar energy inside plants?',
+                                      'Oʻsimliklar ichida qaysi pigment quyosh energiyasini ushlab qoladi?',
                                       style: TextStyle(
                                         color: Colors.black87,
                                         fontSize: 13,
@@ -290,7 +290,7 @@ class _LessonDetailScreenState extends State<LessonDetailScreen> {
                                           SizedBox(width: 6),
                                           Expanded(
                                             child: Text(
-                                              'Chlorophyll, which also gives leaves their green color.',
+                                              'Xlorofill, u barglarga yashil rang ham beradi.',
                                               style: TextStyle(
                                                 color: Color(0xFF639922),
                                                 fontSize: 12,
@@ -312,8 +312,8 @@ class _LessonDetailScreenState extends State<LessonDetailScreen> {
                         // Chapter 3: Glucose and Oxygen
                         _buildChapterCard(
                           chapterNumber: 3,
-                          title: 'Glucose and Oxygen',
-                          bodyText: 'Using light energy, plants transform water and carbon dioxide into glucose for food, releasing oxygen as a vital byproduct.',
+                          title: 'Glyukoza va kislorod',
+                          bodyText: 'Yorugʻlik energiyasidan foydalanib, oʻsimliklar suv va karbonat angidridni oziq-ovqat uchun glyukozaga aylantiradi va hayotiy muhim mahsulot sifatida kislorod ajratib chiqaradi.',
                           iconColor: const Color(0xFFE8E8E8),
                         ),
                         const SizedBox(height: 32),
@@ -432,7 +432,7 @@ class _LessonDetailScreenState extends State<LessonDetailScreen> {
                                 mainAxisSize: MainAxisSize.min,
                                 children: [
                                   const Text(
-                                    'AUDIO LESSON',
+                                    'AUDIO DARS',
                                     style: TextStyle(
                                       color: Color(0xFF949494),
                                       fontSize: 10,
@@ -442,7 +442,7 @@ class _LessonDetailScreenState extends State<LessonDetailScreen> {
                                   ),
                                   const SizedBox(height: 2),
                                   const Text(
-                                    'Section 2: Chlorophyll & Leaves',
+                                    '2-qism: Xlorofill va barglar',
                                     style: TextStyle(
                                       color: Colors.black,
                                       fontWeight: FontWeight.bold,
@@ -733,7 +733,7 @@ class _LessonDetailScreenState extends State<LessonDetailScreen> {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: const [
                   Text(
-                    'Interactive Quiz Lesson Available',
+                    'Interaktiv test darsi mavjud',
                     style: TextStyle(
                       color: Color(0xFF0369A1),
                       fontSize: 14,
@@ -742,7 +742,7 @@ class _LessonDetailScreenState extends State<LessonDetailScreen> {
                   ),
                   SizedBox(height: 4),
                   Text(
-                    'Prefer learning through questions? Switch to the AI interactive tutor mode to test your knowledge on every concept!',
+                    'Savollar orqali oʻrganishni afzal koʻrasizmi? Bilimingizni sinab koʻrish uchun interaktiv rejimga oʻting!',
                     style: TextStyle(
                       color: Colors.black87,
                       fontSize: 12,
@@ -787,7 +787,7 @@ class _LessonDetailScreenState extends State<LessonDetailScreen> {
                 Text('🎮', style: TextStyle(color: Colors.white)),
                 SizedBox(width: 8),
                 Text(
-                  'Start Interactive Quiz Lesson',
+                  'Interaktiv testni boshlash',
                   style: TextStyle(
                     color: Colors.white,
                     fontWeight: FontWeight.bold,
@@ -810,7 +810,7 @@ class _LessonDetailScreenState extends State<LessonDetailScreen> {
           const Align(
             alignment: Alignment.center,
             child: Text(
-              '🎉 Quiz Completed!',
+              '🎉 Test muvaffaqiyatli yakunlandi!',
               style: TextStyle(
                 color: Color(0xFF0369A1),
                 fontSize: 16,
@@ -820,7 +820,7 @@ class _LessonDetailScreenState extends State<LessonDetailScreen> {
           ),
           const SizedBox(height: 12),
           Text(
-            'Your Score: $_quizScore / ${_quizQuestions.length}',
+            'Sizning natijangiz: $_quizScore / ${_quizQuestions.length}',
             style: const TextStyle(
               fontSize: 20,
               fontWeight: FontWeight.bold,
@@ -829,7 +829,7 @@ class _LessonDetailScreenState extends State<LessonDetailScreen> {
           ),
           const SizedBox(height: 8),
           const Text(
-            'Fantastic! You\'ve grasped photosynthesis like a champ. Keep it up!',
+            'Ajoyib! Siz berilgan barcha savollarga muvaffaqiyatli javob berib, darsni mukammal oʻrgandingiz.',
             textAlign: TextAlign.center,
             style: TextStyle(
               fontSize: 12,
@@ -846,7 +846,7 @@ class _LessonDetailScreenState extends State<LessonDetailScreen> {
                       _quizActive = false;
                     });
                   },
-                  child: const Text('Back to lesson'),
+                  child: const Text('Darsga qaytish'),
                 ),
               ),
               const SizedBox(width: 8),
@@ -864,12 +864,12 @@ class _LessonDetailScreenState extends State<LessonDetailScreen> {
                     });
                     ScaffoldMessenger.of(context).showSnackBar(
                       const SnackBar(
-                        content: Text('Subject fully complete! 100% progress recorded.'),
+                        content: Text('Fan toʻliq yakunlandi! 100% oʻzlashtirish qayd etildi.'),
                         backgroundColor: Colors.green,
                       ),
                     );
                   },
-                  child: const Text('Complete Lesson'),
+                  child: const Text('Darsni yakunlash'),
                 ),
               ),
             ],
@@ -886,7 +886,7 @@ class _LessonDetailScreenState extends State<LessonDetailScreen> {
           mainAxisAlignment: MainAxisAlignment.spaceBetween,
           children: [
             Text(
-              'Question ${_currentQuizQuestion + 1} of ${_quizQuestions.length}',
+              '${_currentQuizQuestion + 1}-savol, jami ${_quizQuestions.length}',
               style: const TextStyle(
                 color: Color(0xFF0369A1),
                 fontSize: 11,
@@ -988,7 +988,7 @@ class _LessonDetailScreenState extends State<LessonDetailScreen> {
                 });
               },
               child: Text(
-                _currentQuizQuestion + 1 < _quizQuestions.length ? 'Next' : 'Finish',
+                _currentQuizQuestion + 1 < _quizQuestions.length ? 'Keyingisi' : 'Tugatish',
                 style: const TextStyle(fontWeight: FontWeight.bold, fontSize: 12),
               ),
             ),

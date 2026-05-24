@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
+import 'package:hackathon/widgets/progress_comparison_widget.dart';
+import 'package:hackathon/widgets/session_action_buttons.dart';
 import '../models/subject.dart';
 import '../widgets/stars_rating_widget.dart';
 import '../widgets/stats_grid_widget.dart';
 import '../widgets/mistake_review_widget.dart';
-import '../widgets/progress_comparison_widget.dart';
-import '../widgets/session_action_buttons.dart';
 
 class SessionCompleteScreen extends StatelessWidget {
   final Subject subject;
@@ -93,7 +93,7 @@ class SessionCompleteScreen extends StatelessWidget {
             mainAxisAlignment: MainAxisAlignment.spaceBetween,
             children: [
               const Text(
-                'Session complete! ✨',
+                'Dars yakunlandi! ✨',
                 style: TextStyle(
                   color: Color(0xFF1C1B21),
                   fontSize: 20,
@@ -142,7 +142,7 @@ class SessionCompleteScreen extends StatelessWidget {
               ],
             ),
             child: const Text(
-              '🎉 LEVEL UP! LEVEL 4 → 5',
+              '🎉 DARAJANGIZ KOʻTARILDI! 4 → 5-BOSQICH',
               style: TextStyle(
                 color: Color(0xFF451901),
                 fontSize: 10,
@@ -192,7 +192,7 @@ class SessionCompleteScreen extends StatelessWidget {
                   ),
                   SizedBox(height: 2),
                   Text(
-                    'XP EARNED',
+                    'XP TOʻPLANDI',
                     style: TextStyle(
                       color: Color(0xFF7F77DD),
                       fontSize: 10,

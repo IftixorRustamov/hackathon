@@ -52,7 +52,7 @@ class _MainTabContainerState extends State<MainTabContainer> {
     _subjects = [
       Subject(
         id: 'math',
-        title: 'Math',
+        title: 'Matematika',
         lessons: 12,
         progress: 0.65,
         colorScheme: 'purple',
@@ -60,7 +60,7 @@ class _MainTabContainerState extends State<MainTabContainer> {
       ),
       Subject(
         id: 'science',
-        title: 'Science',
+        title: 'Kimyo/Biologiya',
         lessons: 10,
         progress: 0.40,
         colorScheme: 'green',
@@ -69,7 +69,7 @@ class _MainTabContainerState extends State<MainTabContainer> {
       ),
       Subject(
         id: 'uzbek',
-        title: 'Uzbek Lang',
+        title: 'Oʻzbek tili',
         lessons: 8,
         progress: 1.0,
         colorScheme: 'orange',
@@ -78,7 +78,7 @@ class _MainTabContainerState extends State<MainTabContainer> {
       ),
       Subject(
         id: 'english',
-        title: 'English',
+        title: 'Ingliz tili',
         lessons: 15,
         progress: 0.30,
         colorScheme: 'blue',
@@ -86,7 +86,7 @@ class _MainTabContainerState extends State<MainTabContainer> {
       ),
       Subject(
         id: 'english-2',
-        title: 'English II',
+        title: 'Ingliz tili II',
         lessons: 15,
         progress: 0.30,
         colorScheme: 'blue',
@@ -94,7 +94,7 @@ class _MainTabContainerState extends State<MainTabContainer> {
       ),
       Subject(
         id: 'uzbek-2',
-        title: 'Uzbek Lang II',
+        title: 'Oʻzbek tili II',
         lessons: 8,
         progress: 1.0,
         colorScheme: 'orange',
@@ -128,6 +128,11 @@ class _MainTabContainerState extends State<MainTabContainer> {
         return LeaderboardScreen(
           level: _level,
           studentName: _studentName,
+          onBack: () {
+            setState(() {
+              _currentIndex = 0;
+            });
+          },
         );
       case 2:
         return ProfileScreen(
@@ -173,9 +178,9 @@ class _MainTabContainerState extends State<MainTabContainer> {
         child: Row(
           mainAxisAlignment: MainAxisAlignment.spaceAround,
           children: [
-            _buildNavItem(0, Icons.home_rounded, 'Home'),
-            _buildNavItem(1, Icons.emoji_events_outlined, 'Stars'),
-            _buildNavItem(2, Icons.person_outline_rounded, 'Profile'),
+            _buildNavItem(0, Icons.home_rounded, 'Asosiy'),
+            _buildNavItem(1, Icons.emoji_events_outlined, 'Reyting'),
+            _buildNavItem(2, Icons.person_outline_rounded, 'Profil'),
           ],
         ),
       ),
